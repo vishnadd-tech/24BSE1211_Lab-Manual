@@ -1,4 +1,4 @@
-## Institutional Overview & Course Outcomes {.unnumbered}
+## Institutional Overview & Course Outcomes
 
 ### Vision & Mission
 * **Vision:** To become a globally recognised dynamic institution fostering excellence in education, research and innovation leading to a sustainable and progressive society, while upholding a value system with trust and empowerment at all levels.
