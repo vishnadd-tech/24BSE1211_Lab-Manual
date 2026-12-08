@@ -198,3 +198,4 @@ print("[Printed Page 28 Formula B = k*(-y, -x, 0)/r^2] -> (i) div(B) =", div_B_p
 ```
 
 ---
+https://colab.research.google.com/drive/1pvXcoPGa3HFGEjKbEwSrC6eK2l2l4cdv#scrollTo=xGqG0YQbFhp3
