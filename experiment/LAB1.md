@@ -28,65 +28,94 @@ ROLL_SEED = 42  # Modify this value (e.g., 01 to 99)
 print("1. Hello, World!")
 
 # 2. Basic Arithmetic Operations
-a = 5
-b = 3
-print(f"2. Arithmetic (a={a}, b={b}) -> Addition: {a + b} | Subtraction: {a - b} | Multiplication: {a * b} | Division: {a / b:.4f}")
+#Addition
+a=10
+b=3
+print("Addition:",a+b)
+#Subtraction
+print("Subtraction:",a-b)
+#Multiication
+print("Multiplication:",a*b)
+#Division
+print("Division:",a/b)
+#Floor division
+print("Floor division:",a//b)
+#Modulus
+print("Modulus:",a%b)
+#Exponentiation
+print("Exponentiation:",a**b)
 
 # 3. Variables and Data Types
-x = 10
-y = 3.14
-z = "Python"
-print(f"3. Data Types -> Integer: {x} | Float: {y} | String: {z}")
+#Integer
+x=10
+print("Integer:",x)
+#Float
+y=3.14
+print("Float:",y)
+#String
+z="Python"
+print("String:",z)
+type(z)
 
 # 4. Lists: Creating, accessing, adding, and removing elements
-fruits = ["apple", "banana", "cherry"]
-print("4. Initial List:", fruits, "| First fruit:", fruits[0])
+fruits=["apple","banana","cherry"]
+print("List:",fruits)
+#Accessing elements
+print("first fruit:",fruits[0])
+#Adding an element
 fruits.append("orange")
-print("   Updated list after append:", fruits)
+print("Updated list:",fruits)
+#removing an element
 fruits.remove("banana")
-print("   List after removal:", fruits)
+print("List after removal:",fruits)
 
 # 5. Loops: For loop and While loop
-for_iters = [i for i in range(5)]
-print("5. For loop iterations:", for_iters)
-count = 0
-while_iters = []
-while count < 5:
-    while_iters.append(count)
-    count += 1
-print("   While loop iterations:", while_iters)
+#For loop
+for i in range(5):
+  print("For loop iteration:",i)
+#while loop
+count=0
+while count <5:
+  print("while loop iteration:",count)
+  count+=2
 
 # 6. Conditional Statements (if, elif, else)
-number = 7 + (ROLL_SEED % 5)
-if number > 0:
-    print(f"6. Conditional Check ({number}): Positive number")
-elif number == 0:
-    print("6. Conditional Check: Zero")
+score=20
+if score>=90:
+  print("Grade A")
+if score >=80:
+  print("Grade B")
 else:
-    print("6. Conditional Check: Negative number")
+  print("Fail")
 
 # 7. Functions: Defining and calling functions
-def greet(name):
-    return "Hello, " + name
-
-print("7. Function Calls:", greet("Alice"), "|", greet("Bob"))
+#Defining a function
+def calculate (a,b):
+  return a+b,a-b,a*b
+#Calling the function
+x,y,z=calculate(8,4)
+print(x,y,z)
 
 # 8. Reading and Writing Files
-with open("example.txt", "w") as file:
-    file.write("Hello, World!\n")
-    file.write(f"This is a simple file verified for Roll Seed {ROLL_SEED}.")
-
-with open("example.txt", "r") as file:
-    content = file.read()
-    print("8. File content:\n" + content)
+#writing to a file
+file=open("sample.txt","w")
+file.write("Hello Python\n")
+file.write("This is a simple file")
+file.close()
+#Reading from a file
+file=open("sample.txt","r")
+content=file.read()
+print(content)
+file.close()
 
 # 9. Basic Exception Handling (try, except, finally)
 try:
-    result = 10 / 0
+#Trying to divide by zero
+  result=10/0
 except ZeroDivisionError:
-    print("9. Error: Division by zero is not allowed.")
+  print("Error:Division by zero is not allowed.")
 finally:
-    print("   Finally block: This will always execute.")
+  print("This will always execute")
 ```
 
 ### Result and Discussion
