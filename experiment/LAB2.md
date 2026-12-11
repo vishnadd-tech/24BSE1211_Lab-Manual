@@ -42,7 +42,7 @@ print("1D Array:", array_1d)
 array_2d = np.array([[1, 2, 3], [4, 5, 6]])
 print("2D Array:\n", array_2d)
 
-#Using NumPy Functions
+# Using NumPy Functions
 
  # Creating an array of zeros
 zeros = np.zeros((2, 3))
