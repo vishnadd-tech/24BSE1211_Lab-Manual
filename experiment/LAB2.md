@@ -28,32 +28,70 @@ import sympy as sp
 import matplotlib.pyplot as plt
 
 # ==========================================
-# 1. Basic Usage of NumPy
+# Basic Usage of NumPy
 # ==========================================
-array_1d = np.array([1, 2, 3, 4, 5])
-array_2d = np.array([[1, 2, 3], [4, 5, 6]])
-zeros_arr = np.zeros((2, 3))
-ones_arr = np.ones((2, 3))
-range_array = np.arange(10)
-linspace_array = np.linspace(0, 1, 5)
+1.Importing NumPy
+import numpy as np
 
-print("=== 1. NUMPY ARRAYS & OPERATIONS ===")
-print("1D Array:", array_1d, "| Linspace Array:", linspace_array)
+2.Creating Arrays
+# Creating a 1D array
+array_1d = np.array([1, 2, 3, 4, 5])
+print("1D Array:", array_1d)
+
+# Creating a 2D array
+array_2d = np.array([[1, 2, 3], [4, 5, 6]])
 print("2D Array:\n", array_2d)
 
+#Using NumPy Functions
+
+ # Creating an array of zeros
+zeros = np.zeros((2, 3))
+print("Array of Zeros:\n", zeros)
+
+# Creating an array of ones
+ones = np.ones((2, 3))
+print("Array of Ones:\n", ones)
+
+# Creating an array with a range of values
+range_array = np.arange(10)
+print("Range Array:", range_array)
+
+# Creating an array with evenly spaced values
+linspace_array = np.linspace(0, 1, 5)
+print("Linspace Array:", linspace_array)
+
+# 3.Basic Operations
+
+# Element-wise addition
 a = np.array([1, 2, 3])
 b = np.array([4, 5, 6])
-print("Element-wise -> Add:", a + b, "| Sub:", a - b, "| Mul:", a * b, "| Div:", np.round(a / b, 3))
+print("Addition:", a + b)
 
-angles = np.array([0, np.pi / 2, np.pi])
-print("Sine Values:", np.round(np.sin(angles), 4))
-print("Exponential e^a:", np.round(np.exp(a), 4), "| Sqrt(a):", np.round(np.sqrt(a), 4))
+# Element-wise subtraction
+print("Subtraction:", a - b)
 
-reshaped_array = np.arange(6).reshape((2, 3))
-indices = [0, 2, 4]
-print("Element at index 2:", array_1d[2], "| Slice [1:4]:", array_1d[1:4], "| Fancy [0,2,4]:", array_1d[indices])
-print(f"Aggregations -> Sum: {np.sum(array_1d)}, Mean: {np.mean(array_1d)}, Max: {np.max(array_1d)}, Min: {np.min(array_1d)}")
-print("Broadcasted 2D + 1D:\n", array_2d + np.array([1, 2, 3]))
+# Element-wise multiplication
+print("Multiplication:", a * b)
+
+# Element-wise division
+print("Division:", a / b)
+
+#Mathematical Functions
+
+# Sine function
+angles = np.array([0, np.pi/2, np.pi])
+sin_values = np.sin(angles)
+print("Sine Values:", sin_values)
+
+# Exponential function
+exp_values = np.exp(a)
+print("Exponential Values:", exp_values)
+
+# Square root function
+sqrt_values = np.sqrt(a)
+print("Square Root Values:", sqrt_values)
+
+
 
 # ==========================================
 # 2. Basic Usage of SymPy
